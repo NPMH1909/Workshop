@@ -7,7 +7,6 @@
    - Tạo Security Groups  
    - Tạo IAM Role EC2  
    - Tạo EC2 instance  
-   - Tạo User IAM  
 3. Lưu trữ hình ảnh với S3  
 4. Thiết lập gửi email với Amazon SES  
 5. Triển khai DocumentDB  
